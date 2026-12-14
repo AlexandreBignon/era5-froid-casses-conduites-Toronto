@@ -5,7 +5,7 @@ Notebook Python qui relie la température minimale journalière (réanalyse **ER
 ## Ce que fait le notebook
 
 1. Télécharge la température à 2 m ERA5 (valeurs horaires 1990-2016) pour le point de Toronto, en une seule requête.
-2. Obtient la température minimale de chaque jour et la relie au nombre de casses du jour.
+2. Calcule la température minimale de chaque jour et la relie au nombre de casses du jour.
 3. **Méthode 1** (inspirée de Bruaset et Sægrov, 2018) : taux de casse par classe de 1 °C de température minimale, puis régression linéaire (OLS).
 4. **Méthode 2** : régression de Poisson jour par jour, avec l'année comme variable de contrôle.
 5. Teste un décalage de 0 à 7 jours entre le froid et la casse, sépare l'effet du froid de celui de la saison, et vérifie si les jours sont indépendants.
@@ -21,7 +21,7 @@ Notebook Python qui relie la température minimale journalière (réanalyse **ER
 ## Données
 
 * **Température** : ERA5 (Copernicus Climate Change Service), jeu *ERA5 hourly time-series data on single levels*. *Generated using or contains modified Copernicus Climate Change Service information. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.*
-* **Casses** : Ville de Toronto, portail de données ouvertes (open.toronto.ca), jeu « watermain breaks 1990 to 2016 ». Licence : à vérifier sur la page du jeu de données.
+* **Casses** : Ville de Toronto, portail de données ouvertes (open.toronto.ca), jeu « watermain breaks 1990 to 2016 ».
 
 Le fichier de casses n'est pas inclus dans ce dépôt : téléchargez-le sur le portail (version Excel) et placez-le dans `data/watermain-breaks-1990-to-2016-excel.xlsx`.
 
